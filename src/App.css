@@ -1,0 +1,50 @@
+@import "tailwindcss";
+body {
+  margin: 0;
+  background: white;
+  color: black;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.time {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #4caf50;
+  color: white;
+}
+
+button:hover {
+  background: #45a049;
+}
+
+button:nth-child(2) {
+  background: #f39c12;
+}
+
+button:nth-child(3) {
+  background: #e74c3c;
+}
